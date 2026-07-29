@@ -1,0 +1,6 @@
+# Build artifacts
+*.hex
+*.elf
+build/
+.DS_Store
+Thumbs.db
